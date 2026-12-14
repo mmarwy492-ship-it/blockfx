@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "blockfx",
+  "version": "${version}",
+  "name": "BlockFX - Mining & Hit Effects",
+  "description": "เอฟเฟกต์สวยๆ ตอนขูด ขุด และตีทุกอย่าง มีหลายธีมให้เลือก",
+  "authors": ["You"],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["com.example.blockfx.BlockFxMod"],
+    "client": ["com.example.blockfx.client.BlockFxClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
